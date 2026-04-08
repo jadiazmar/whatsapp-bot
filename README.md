@@ -111,6 +111,10 @@ El bot identifica palabras clave en los mensajes y consulta la base de datos par
 
 ---
 
+##  Nota sobre WhatsApp Web
+
+Este proyecto utiliza una conexión no oficial a WhatsApp Web mediante la librería `whatsapp-web.js`, por lo que depende de una sesión activa escaneada mediante código QR.
+
 ##  Autor
 
 **Julian Adolfo Diaz Marquez**
