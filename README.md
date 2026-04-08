@@ -1,0 +1,126 @@
+# 🤖 WhatsApp Bot Cotizador con Node.js y MongoDB
+
+Bot de WhatsApp desarrollado con Node.js que permite responder mensajes automáticamente y realizar cotizaciones de productos almacenados en MongoDB.
+
+---
+
+##  Características
+
+*  Responde mensajes de WhatsApp en tiempo real
+*  Comandos simples como `hola`, `cotizar lapiz`, etc.
+*  Consulta productos desde base de datos (MongoDB)
+*  Inicialización automática de productos
+*  Fácil de escalar para pedidos y ventas reales
+
+---
+
+##  Tecnologías utilizadas
+
+* Node.js
+* MongoDB
+* Mongoose
+* whatsapp-web.js
+* qrcode-terminal
+
+---
+
+##  Estructura del proyecto
+
+```
+whatsapp-bot/
+│
+├─ models/
+│   └─ Producto.js
+├─ index.js
+├─ initProducts.js
+├─ package.json
+├─ package-lock.json
+└─ node_modules/
+```
+
+---
+
+##  Instalación
+
+1. Clonar el repositorio:
+
+```
+git clone https://github.com/jadiazmar/whatsapp-bot.git
+cd whatsapp-bot
+```
+
+2. Instalar dependencias:
+
+```
+npm install
+```
+
+---
+
+##  Configuración de la base de datos
+
+Asegúrate de tener MongoDB ejecutándose localmente:
+
+```
+mongod
+```
+
+Luego inicializa los productos:
+
+```
+npm run init-db
+```
+
+---
+
+##  Ejecución del proyecto
+
+```
+npm start
+```
+
+Se generará un código QR en la consola.
+
+ Escanéalo con tu WhatsApp para activar el bot.
+
+---
+
+##  Ejemplos de uso
+
+Envía mensajes como:
+
+* `hola`
+* `cotizar lapiz`
+* `cotizar cuaderno`
+* `gracias`
+
+---
+
+##  Funcionalidad principal
+
+El bot identifica palabras clave en los mensajes y consulta la base de datos para responder con precios de productos.
+
+---
+
+##  Mejoras futuras
+
+*  Sistema de pedidos
+*  Integración con pagos
+*  Panel de administración
+*  Despliegue en servidor (24/7)
+
+---
+
+##  Autor
+
+**Julian Adolfo Diaz Marquez**
+Desarrollador en formación enfocado en soluciones prácticas con Node.js y automatización.
+
+---
+
+##  Licencia
+
+Este proyecto está bajo la licencia ISC.
+
+
+
