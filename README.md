@@ -80,6 +80,8 @@ npm start
 ```
 
 Se generará un código QR en la consola.
+<img width="492" height="569" alt="image" src="https://github.com/user-attachments/assets/a73efb5f-138b-4a67-bf9f-ed1cd4a0e78d" />
+
 
  Escanéalo con tu WhatsApp para activar el bot.
 
